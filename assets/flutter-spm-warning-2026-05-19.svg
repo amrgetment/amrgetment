@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560">
+  <rect width="1600" height="560" fill="#1e1e1e"/>
+  <g font-family="Menlo, Monaco, Consolas, monospace" font-size="24" fill="#22c7f2">
+    <text x="16" y="40">
+      <tspan x="16" dy="0">The following plugins do not support Swift Package Manager for ios:</tspan>
+      <tspan x="40" dy="34">- patrol</tspan>
+      <tspan x="40" dy="34">- keyboard_insets_mobile</tspan>
+      <tspan x="40" dy="34">- segment_analytics</tspan>
+      <tspan x="40" dy="34">- flutter_fgbg</tspan>
+      <tspan x="40" dy="34">- permission_handler_apple</tspan>
+      <tspan x="40" dy="34">- open_settings_plus</tspan>
+      <tspan x="40" dy="34">- open_file_ios</tspan>
+      <tspan x="40" dy="34">- fluttertoast</tspan>
+      <tspan x="40" dy="34">- flutter_security_checker</tspan>
+      <tspan x="40" dy="34">- flutter_image_compress_common</tspan>
+      <tspan x="40" dy="34">- heif_converter</tspan>
+      <tspan x="16" dy="34">This will become an error in a future version of Flutter. Please contact the plugin maintainers to request Swift</tspan>
+      <tspan x="16" dy="34">Package Manager adoption.</tspan>
+      <tspan x="16" dy="34">The following plugins do not support Swift Package Manager for macos:</tspan>
+      <tspan x="40" dy="34">- patrol</tspan>
+      <tspan x="40" dy="34">- segment_analytics</tspan>
+      <tspan x="40" dy="34">- flutter_image_compress_macos</tspan>
+      <tspan x="16" dy="34">This will become an error in a future version of Flutter. Please contact the plugin maintainers to request Swift</tspan>
+      <tspan x="16" dy="34">Package Manager adoption.</tspan>
+    </text>
+  </g>
+</svg>
